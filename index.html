@@ -550,6 +550,29 @@
 
     <script src="app.js"></script>
     <script>
+      // Sticky-header offset: measure topbar (+ ticker when visible) so
+      // anchor jumps land below them on any viewport, including phones
+      // where the nav wraps to 2 or 3 rows.
+      (function() {
+        const topbar = document.querySelector('.topbar');
+        const ticker = document.getElementById('liveTicker');
+        const root = document.documentElement;
+        function measure() {
+          let offset = topbar ? topbar.getBoundingClientRect().height : 72;
+          if (ticker && !ticker.hidden && document.body.classList.contains('ticker-visible')) {
+            offset += ticker.getBoundingClientRect().height;
+          }
+          root.style.setProperty('--scroll-offset', Math.ceil(offset) + 'px');
+        }
+        measure();
+        window.addEventListener('resize', measure, { passive: true });
+        // Recalculate when ticker shows/hides (body class toggles)
+        if (window.MutationObserver) {
+          new MutationObserver(measure).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+          if (ticker) new MutationObserver(measure).observe(ticker, { attributes: true, attributeFilter: ['hidden'] });
+        }
+      })();
+
       // Scroll-spy: highlight active nav link
       (function() {
         const links = Array.from(document.querySelectorAll('.topbar nav a'));
