@@ -510,7 +510,8 @@ footer { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wr
   .contact-grid, .toolbar, .app-modal-body, .whatsapp-modal-body {
     grid-template-columns: 1fr;
   }
-  .section { padding-left: 18px; padding-right: 18px; }
+  .section { padding-left: 18px; padding-right: 18px; scroll-margin-top: 160px; }
+  body.ticker-visible .section { scroll-margin-top: 210px; }
   .contact-card { text-align: center; }
   .contact-actions { justify-content: center; }
 }
@@ -713,7 +714,7 @@ footer { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wr
 }
 
 /* body offset so content isn't hidden under the ticker when it's visible */
-body.ticker-visible main { scroll-margin-top: 104px; }
+body.ticker-visible .section { scroll-margin-top: 134px; }
 body.ticker-visible .hero { padding-top: clamp(24px, 3vw, 48px); }
 
 @media (max-width: 720px) {
