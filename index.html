@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lockheed Martin | Realize LIVE Event Guide</title>
+    <meta name="description" content="A Lockheed Martin guide for Realize LIVE sessions, logistics, floor plans, and attendee planning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Lockheed Martin Realize LIVE guide home">
+        <span class="brand-mark">LM</span>
+        <span>
+          <strong>Lockheed Martin</strong>
+          <small>Realize LIVE Event Guide</small>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#executive">Executive</a>
+        <a href="#spotlight">LM Sessions</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#aerospace">Aerospace</a>
+        <a href="#planning">Planning</a>
+        <a href="#nightly">Nightly</a>
+        <a href="#logistics">Logistics</a>
+        <a href="#support">Support</a>
+      </nav>
+    </header>
+
+    <!-- ── Now & Next ticker ──────────────────────────────── -->
+    <div id="liveTicker" class="live-ticker" hidden aria-label="Live session ticker">
+      <div class="live-ticker-label">
+        <span class="live-dot"></span>
+        <span id="liveTickerLabel">Now &amp; Next</span>
+      </div>
+      <div class="live-ticker-track-wrap">
+        <div class="live-ticker-track" id="liveTickerTrack">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </div>
+    <!-- ── /Now & Next ticker ─────────────────────────────── -->
+
+    <main id="home">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Customer Event Guide | Detroit, Michigan</p>
+          <h1 id="heroTitle">Plan Realize LIVE around the Lockheed Martin digital thread.</h1>
+          <p>A practical field guide for finding Lockheed Martin sessions, building a focused agenda, navigating Huntington Place, and connecting Siemens Xcelerator topics to aerospace engineering, manufacturing, flight test, and sustainment priorities.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#spotlight">View LM Sessions</a>
+            <a class="button secondary" href="#agenda">Explore Full Agenda</a>
+            <button class="button whatsapp" type="button" data-open-modal="whatsappModal">Join WhatsApp Group</button>
+          </div>
+        </div>
+        <div class="hero-info-row" aria-label="Event facts and coordination">
+          <aside class="hero-panel" aria-label="Event facts">
+            <div>
+              <span>Event</span>
+              <strong>Realize LIVE Americas 2026</strong>
+            </div>
+            <div>
+              <span>Venue</span>
+              <strong>Huntington Place, Detroit</strong>
+            </div>
+            <div>
+              <span>Lockheed Focus</span>
+              <strong id="lockheedCount">Loading sessions</strong>
+            </div>
+            <p class="image-credit">Hero image: F-35 Lightning II, U.S. Navy photo via Wikimedia Commons.</p>
+            <button class="button secondary" type="button" data-open-modal="appModal">Download Event App</button>
+          </aside>
+          <aside class="hero-qr-card">
+            <img src="assets/lockheed-whatsapp-qr.png" alt="QR code for the RealizeLive 2026 Lockheed Martin WhatsApp group">
+            <div>
+              <span>WhatsApp Group</span>
+              <strong>Coordinate with the Lockheed team on-site.</strong>
+              <p>Scan the QR or open the invite link from your phone for session meetups, room changes, and quick logistics.</p>
+              <a href="https://chat.whatsapp.com/JEh4fFhtzO4KOjr1K8ELQd" target="_blank" rel="noopener noreferrer">Open invite →</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="overview" class="section overview">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">What to prioritize</p>
+            <h2>Aerospace sessions with practical implementation value.</h2>
+          </div>
+          <p class="section-note">The guide highlights Lockheed Martin-led content first, then keeps the complete extracted Realize LIVE agenda available for search and filtering.</p>
+        </div>
+        <div class="metric-grid">
+          <article><span id="totalSessions">0</span><p>Total extracted sessions</p></article>
+          <article><span id="trainingSessions">0</span><p>Training opportunities</p></article>
+          <article><span id="recommendedSessions">0</span><p>Recommended sessions</p></article>
+          <article><span id="lmSessions">0</span><p>Lockheed Martin mentions</p></article>
+        </div>
+      </section>
+
+      <section id="executive" class="section executive">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">Executive sessions</p>
+            <h2>Main-stage and domain leadership sessions to prioritize.</h2>
+          </div>
+          <p class="section-note">Start here for the strategic Siemens Xcelerator story, then use the domain cards to find the agenda sessions most relevant to Lockheed Martin leaders and technical owners.</p>
+        </div>
+        <div class="executive-feature-grid">
+          <article class="executive-card primary-exec">
+            <img src="assets/Hemmelgarn_on9eu0.png" alt="Tony Hemmelgarn headshot">
+            <div>
+              <span>Mainstage keynote</span>
+              <h3>Tony Hemmelgarn</h3>
+              <p class="exec-title">President and CEO, Siemens Digital Industries Software</p>
+              <p>Industrial intelligence, digital twin strategy, trusted lifecycle data, and the role of AI in engineering and manufacturing transformation.</p>
+              <div class="exec-meta">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Mon Jun 1 · 4:00–5:30 PM</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Hall B</span>
+              </div>
+            </div>
+          </article>
+          <article class="executive-card primary-exec">
+            <img src="assets/bohman_tswudv.png" alt="Joe Bohman headshot">
+            <div>
+              <span>Product leadership keynote</span>
+              <h3>Joe Bohman</h3>
+              <p class="exec-title">Executive Vice President, PLM Products, Siemens Digital Industries Software</p>
+              <p>What is ahead for Siemens Software, including product direction, platform priorities, and AI-powered enhancements across engineering workflows.</p>
+              <div class="exec-meta">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tue Jun 2 · 9:00–10:00 AM</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Hall B</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="venue-hint">
+          <div class="venue-hint-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Both keynotes are in <strong>Hall B</strong>. Room numbers in the agenda (e.g. 413 A/B, 250 A) are on the numbered upper floors — use the floor plans to get oriented before your first session.</span>
+          </div>
+          <button class="button secondary" type="button" data-open-modal="floorModal">View Floor Plans</button>
+        </div>
+        <div class="domain-grid">
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4M12 11l-5 6M12 11l5 6"/></svg>
+            </div>
+            <span>Domain</span><h3>Teamcenter and PLM</h3>
+            <p>Leadership-level sessions on BOM, configuration, Polarion, Active Workspace, lifecycle collaboration, and the enterprise digital thread.</p>
+            <button class="text-button" type="button" data-topic-jump="Teamcenter">Show Teamcenter sessions</button>
+          </article>
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4.09 12.96A1 1 0 005 14.5h5.5L11 22l8.91-10.96A1 1 0 0019 9.5h-5.5L13 2z"/></svg>
+            </div>
+            <span>Domain</span><h3>Capital and electrical systems</h3>
+            <p>Capital keynote and electrical design sessions covering E/E complexity, 3D electrical design, routing, wiring, and automation.</p>
+            <button class="text-button" type="button" data-topic-jump="Capital">Show Capital sessions</button>
+          </article>
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            </div>
+            <span>Domain</span><h3>NX and manufacturing engineering</h3>
+            <p>NX CAD, NX CAM, Designcenter NX, AI-assisted machining, MBD, and CAD-to-part digital manufacturing workflows.</p>
+            <button class="text-button" type="button" data-topic-jump="NX">Show NX sessions</button>
+          </article>
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20M4 20V10l6-4v4l6-4v4l4-3v9"/><rect x="9" y="14" width="6" height="6"/></svg>
+            </div>
+            <span>Domain</span><h3>Digital manufacturing and operations</h3>
+            <p>Opcenter, Insights Hub, Easy Plan, Tecnomatix, MES, production digital twin, and AI-enabled manufacturing operations.</p>
+            <button class="text-button" type="button" data-topic-jump="Manufacturing">Show Manufacturing sessions</button>
+          </article>
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h3l3-7 4 14 3-10 3 6 2-3h2"/></svg>
+            </div>
+            <span>Domain</span><h3>Simulation, SPDM, and MBSE</h3>
+            <p>Simcenter, SPDM, SysML, MBSE, reliability digital twins, AI-assisted verification, and high-fidelity simulation strategy.</p>
+            <button class="text-button" type="button" data-topic-jump="Simulation">Show Simulation sessions</button>
+          </article>
+          <article class="domain-card">
+            <div class="domain-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+            </div>
+            <span>Domain</span><h3>AI and digital transformation</h3>
+            <p>Cross-domain AI, copilots, analytics, agentic workflows, production intelligence, and executive-level modernization themes.</p>
+            <button class="text-button" type="button" data-topic-jump="AI">Show AI sessions</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="spotlight" class="section">
+        <div class="section-head split">
+          <div><p class="eyebrow">Lockheed Martin track</p><h2>Sessions to put on the short list.</h2></div>
+          <p class="section-note">These are sessions where Lockheed Martin appears in the title, speakers, or description.</p>
+        </div>
+        <div id="spotlightGrid" class="spotlight-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="planning" class="section planning">
+        <div class="section-head split">
+          <div><p class="eyebrow">Attendee planning</p><h2>Useful details from the official Realize LIVE FAQ.</h2></div>
+          <p class="section-note">These items are the practical "before you go" details Lockheed Martin attendees should confirm before travel and revisit on-site.</p>
+        </div>
+        <div class="planning-grid">
+          <article class="planning-card"><span>01</span><h3>Registration and app access</h3><p>Registration for Realize LIVE Americas is scheduled to close Friday, May 29, 2026, unless the event sells out earlier. Registered attendees receive access to the mobile app for agenda planning and networking.</p></article>
+          <article class="planning-card"><span>02</span><h3>Travel and hotel readiness</h3><p>Use your registration confirmation for hotel-rate links and official travel details. The venue is Huntington Place, 1 Washington Blvd, Detroit, MI 48226.</p></article>
+          <article class="planning-card"><span>03</span><h3>On-site comfort</h3><p>Plan for business casual dress and comfortable shoes. Wi-Fi is expected in main conference areas, and coat/luggage check is expected to be available throughout the event.</p></article>
+          <article class="planning-card"><span>04</span><h3>Meals and dietary needs</h3><p>Full conference registration includes daily lunches, refreshment breaks, and evening networking receptions. Dietary requirements should be selected during registration.</p></article>
+          <article class="planning-card"><span>05</span><h3>Networking targets</h3><p>Use the app and venue time to connect through the Solutions Center, Connections Lounge, Community Corner, Innovation Hub, sponsor areas, and receptions.</p></article>
+          <article class="planning-card"><span>06</span><h3>Post-event follow-up</h3><p>Some general and breakout sessions are expected to be recorded. Presentations and files may appear later in the event site or the session downloads area when presenters make them available.</p></article>
+        </div>
+        <div class="checklist-band">
+          <div><p class="eyebrow">Lockheed checklist</p><h3>Before arriving in Detroit</h3></div>
+          <ul>
+            <li>Install the Realize LIVE app and save the seven Lockheed-relevant sessions.</li>
+            <li>Confirm hotel, travel, registration confirmation, and any dietary requirements.</li>
+            <li>Identify Siemens contacts and internal Lockheed owners for each priority topic.</li>
+            <li>Prepare questions for digital thread, SPDM, Capital, Easy Plan, flight test, and PSDM sessions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="agenda" class="section agenda-section">
+        <div class="section-head split">
+          <div><p class="eyebrow">Full agenda explorer</p><h2>Search every pulled session.</h2></div>
+          <p class="section-note">Use the controls to narrow by day, format, and topic area. Calendar files can be created from sessions with complete date data.</p>
+        </div>
+        <div class="toolbar chip-toolbar" aria-label="Agenda filters">
+          <label class="search-field">
+            <span>Search</span>
+            <input id="sessionSearch" type="search" placeholder="Search title, speaker, keyword, or description">
+          </label>
+          <div class="chip-filter" aria-label="Filter by day"><span>Day</span><div id="dayFilter" class="chip-row"></div></div>
+          <div class="chip-filter" aria-label="Filter by session type"><span>Format</span><div id="typeFilter" class="chip-row"></div></div>
+          <div class="chip-filter topic-filter" aria-label="Filter by topic area"><span>Topic area</span><div id="topicFilter" class="chip-row"></div></div>
+        </div>
+        <div class="result-bar">
+          <strong id="resultCount">0 sessions</strong>
+          <button id="resetFilters" class="text-button" type="button">Reset filters</button>
+        </div>
+        <div id="agendaGrid" class="agenda-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="aerospace" class="section aerospace">
+        <div class="section-head split">
+          <div><p class="eyebrow">Adjacent aerospace insight</p><h2>Understanding the Boeing and Northrop sessions.</h2></div>
+          <p class="section-note">These sessions can help Lockheed Martin attendees benchmark how other aerospace and defense organizations are approaching similar digital thread, manufacturing, and support challenges.</p>
+        </div>
+        <div class="aerospace-grid">
+          <article class="aerospace-card">
+            <div class="aerospace-card-head"><span>Boeing</span><strong id="boeingCount">0 sessions</strong></div>
+            <h3>Watch for production-scale digital thread patterns.</h3>
+            <p>Boeing sessions are useful for seeing how large aerospace programs are connecting PLM, MBSE, manufacturing planning, quality, electrical design, and service lifecycle workflows across program execution.</p>
+            <ul><li>MBSE and PLM integration for digital engineering.</li><li>Opcenter, Mendix, and BOP management for connected manufacturing.</li><li>Capital automation, electrical publishing, and MBE realization.</li><li>Teamcenter, Easy Plan, and service lifecycle topics for operational scale.</li></ul>
+            <button class="button primary" type="button" data-company-filter="Boeing">Show Boeing Sessions</button>
+          </article>
+          <article class="aerospace-card">
+            <div class="aerospace-card-head"><span>Northrop Grumman</span><strong id="northropCount">0 sessions</strong></div>
+            <h3>Look for lessons in deployment, data reuse, and adoption.</h3>
+            <p>Northrop sessions can be read as peer examples for digital transformation, supply chain intelligence, Teamcenter adoption, and cross-functional operating models in A&amp;D contexts.</p>
+            <ul><li>Digital transformation lessons in mission systems environments.</li><li>Supplier and product-data visibility across engineering and operations.</li><li>Change management patterns for enterprise PLM adoption.</li><li>Session questions that translate well into Lockheed planning discussions.</li></ul>
+            <button class="button primary" type="button" data-company-filter="Northrop">Show Northrop Sessions</button>
+          </article>
+        </div>
+        <div class="question-panel">
+          <p class="eyebrow">How to use these sessions</p>
+          <h3>Questions to bring back to the Lockheed team</h3>
+          <div class="question-grid">
+            <p>Which parts of their workflow resemble ours closely enough to benchmark?</p>
+            <p>Where are they solving integration, governance, or adoption problems differently?</p>
+            <p>Which Siemens capabilities are being used as platform patterns rather than point tools?</p>
+            <p>What should we ask Siemens account and product teams after hearing the peer examples?</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="nightly" class="section nightly">
+        <div class="section-head split">
+          <div><p class="eyebrow">Evening events</p><h2>Make room for the fun parts of Realize LIVE.</h2></div>
+          <p class="section-note">The evening receptions are useful for informal Siemens conversations, peer networking, and reconnecting with the Lockheed team after the day's sessions.</p>
+        </div>
+        <div class="nightly-grid">
+          <article class="night-card">
+            <img src="assets/realize-live-ballroom-vip.jpg" alt="Large Realize LIVE ballroom audience with VIP seating sign">
+            <div><span>Monday</span><h3>Welcome reception</h3><div class="night-meta"><strong>5:00 PM – 7:30 PM</strong><em>Front Terrace + Outdoor spaces</em></div><p>Start the week by getting oriented, meeting Siemens teams, and finding other Lockheed attendees before the agenda gets busy.</p></div>
+          </article>
+          <article class="night-card">
+            <img src="assets/realize-live-networking.jpg" alt="Realize LIVE attendees networking in a professional lounge setting">
+            <div><span>Tuesday</span><h3>Partner and sponsor reception</h3><div class="night-meta"><strong>5:00 PM – 7:00 PM</strong><em>Solutions Center, Hall C</em></div><p>Use this night for partner conversations, customer-to-customer networking, and follow-up from the first full day of sessions.</p></div>
+          </article>
+          <article class="night-card featured-night">
+            <img src="assets/realize-live-mainstage-f35.jpg" alt="Realize LIVE mainstage with aerospace presentation imagery">
+            <div><span>Tuesday</span><h3>Aerospace, Defense, Marine, Federal meetup</h3><div class="night-meta"><strong>7:00 PM – 8:00 PM</strong><em>Level 2 Grand Riverview Ballroom Foyer</em></div><p>Stay after the partner reception for the A&amp;D-focused industry meetup, a useful place for mission-critical engineering and digital transformation conversations.</p></div>
+          </article>
+          <article class="night-card">
+            <img src="assets/realize-live-celebration.jpg" alt="Realize LIVE entertainment and closing celebration graphic">
+            <div><span>Wednesday</span><h3>Closing celebration</h3><div class="night-meta"><strong>5:00 PM – 9:00 PM</strong><em>Hall B + Foyer</em></div><p>Wrap the week with the bigger social event, compare notes, and capture the follow-ups to bring back to the team.</p></div>
+          </article>
+        </div>
+        <div class="nightly-tip"><strong>Lockheed tip:</strong><span>Use the WhatsApp group to coordinate meetups before each reception and to share where the team is gathering.</span></div>
+      </section>
+
+      <section id="logistics" class="section logistics">
+        <div class="section-head split">
+          <div><p class="eyebrow">Venue logistics</p><h2>Huntington Place, app setup, and floor plans.</h2></div>
+          <p class="section-note">Keep the app and venue maps handy before moving between customer meetings, training, and breakout rooms.</p>
+        </div>
+        <div class="logistics-grid">
+          <article class="logistics-card">
+            <h3>Event app</h3>
+            <p>Use the Realize LIVE mobile app to finalize your personal agenda, receive updates, and check session locations.</p>
+            <button class="button primary" type="button" data-open-modal="appModal">Open QR Codes</button>
+          </article>
+          <article class="logistics-card">
+            <h3>Floor plans</h3>
+            <p>Review Huntington Place levels 1 through 4, including Solutions Center, ballrooms, and meeting rooms.</p>
+            <button class="button primary" type="button" data-open-modal="floorModal">View Floor Plans</button>
+          </article>
+          <article class="logistics-card image-card">
+            <img src="assets/peoplemover_ri3pjs.png" alt="Detroit People Mover route map">
+            <div><h3>Downtown transit</h3><p>The Detroit People Mover loop can help with downtown movement around the venue and hotels.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="support" class="section support">
+        <div class="support-copy">
+          <p class="eyebrow">On-site planning</p>
+          <h2>Need help during Realize LIVE?</h2>
+          <p>For Lockheed Martin attendee coordination, session planning, meeting questions, or quick on-site logistics, reach out directly.</p>
+        </div>
+        <div class="contact-grid" aria-label="Siemens contacts">
+          <article class="contact-card">
+            <img src="assets/chris-martini.jpg" alt="Chris Martini" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <div class="contact-photo-fallback">CM</div>
+            <div class="contact-card-body">
+              <span>Siemens contact</span><h3>Chris Martini</h3>
+              <a class="contact-phone" href="tel:+12143072888">214 307 2888</a>
+              <div class="contact-actions">
+                <a class="button primary" href="tel:+12143072888">Call Chris</a>
+                <a class="button secondary" href="sms:+12143072888">Text Chris</a>
+              </div>
+            </div>
+          </article>
+          <article class="contact-card">
+            <img src="assets/gabi-molina.jpg" alt="Gabrielle Molina, Gabi" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <div class="contact-photo-fallback">GM</div>
+            <div class="contact-card-body">
+              <span>Siemens contact</span><h3>Gabrielle Molina</h3>
+              <p class="contact-alias">Gabi</p>
+              <p class="contact-note">Available for Lockheed Martin attendee coordination and on-site support.</p>
+            </div>
+          </article>
+          <article class="contact-card">
+            <img src="assets/paul-ebensberger.jpg" alt="Paul Ebensberger" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <div class="contact-photo-fallback">PE</div>
+            <div class="contact-card-body">
+              <span>Siemens contact</span><h3>Paul Ebensberger</h3>
+              <a class="contact-phone" href="tel:+12142077717">214 207 7717</a>
+              <div class="contact-actions">
+                <a class="button primary" href="tel:+12142077717">Call Paul</a>
+                <a class="button secondary" href="sms:+12142077717">Text Paul</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Prepared for Lockheed Martin attendees</span>
+      <span>Realize LIVE Americas 2026</span>
+    </footer>
+
+    <dialog id="appModal" class="modal">
+      <div class="modal-header">
+        <div><p class="eyebrow">Mobile app</p><h2>Download Realize LIVE</h2></div>
+        <button class="icon-button" type="button" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="app-modal-body">
+        <img src="assets/QRCodes_eh34nt.png" alt="QR codes for Apple App Store and Google Play">
+        <ol>
+          <li>Scan the QR code or open Apple App Store / Google Play.</li>
+          <li>Search for Realize LIVE.</li>
+          <li>Use event passcode <strong>Realize26</strong>.</li>
+          <li>Save sessions to your personal agenda.</li>
+        </ol>
+      </div>
+    </dialog>
+
+    <dialog id="whatsappModal" class="modal whatsapp-modal">
+      <div class="modal-header">
+        <div><p class="eyebrow">On-site coordination</p><h2>Join the Lockheed WhatsApp group</h2></div>
+        <button class="icon-button" type="button" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="whatsapp-modal-body">
+        <div class="qr-shell">
+          <img src="assets/lockheed-whatsapp-qr.png" alt="QR code for the RealizeLive 2026 Lockheed Martin WhatsApp group" onerror="this.closest('.qr-shell').classList.add('is-missing')">
+          <div class="qr-missing"><strong>QR image needed</strong><span>Save the uploaded QR as assets/lockheed-whatsapp-qr.png or share the invite link.</span></div>
+        </div>
+        <div>
+          <h3>Use this during the event</h3>
+          <p>Coordinate session meetups, quick logistics, room changes, and follow-up conversations with the Lockheed Martin Realize LIVE group.</p>
+          <a class="button whatsapp direct-whatsapp" href="https://chat.whatsapp.com/JEh4fFhtzO4KOjr1K8ELQd" target="_blank" rel="noopener noreferrer">Open WhatsApp Invite</a>
+          <ul>
+            <li>Open WhatsApp and use the camera or QR scanner.</li>
+            <li>Scan the invite QR.</li>
+            <li>On your phone, tap the invite button instead.</li>
+            <li>Join the RealizeLive 2026 Lockheed Martin Group.</li>
+          </ul>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="floorModal" class="modal wide-modal">
+      <div class="modal-header">
+        <div><p class="eyebrow">Venue navigation</p><h2>Huntington Place room guide</h2></div>
+        <button class="icon-button" type="button" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="floor-guide">
+        <p class="floor-guide-tip"><strong>Room numbers tell you the floor.</strong> 140A → Level 1 &nbsp;·&nbsp; 250A → Level 2 &nbsp;·&nbsp; 320 → Level 3 &nbsp;·&nbsp; 413A → Level 4. Blue rooms are used for Realize LIVE sessions.</p>
+
+        <div class="floor-level">
+          <div class="floor-level-header">
+            <span class="floor-badge l1">Level 1</span>
+            <span>Exhibit Halls · Solutions Center · Training Labs (rooms 110–142)</span>
+          </div>
+          <div class="floor-rooms">
+            <span class="room-pill main-hall">Hall E1</span>
+            <span class="room-pill main-hall">Hall E2</span>
+            <span class="room-pill main-hall">Hall E3</span>
+            <span class="room-pill rl">Room 140A</span>
+            <span class="room-pill rl">Room 140B</span>
+            <span class="room-pill rl">Room 140C</span>
+            <span class="room-pill rl">Room 140D</span>
+            <span class="room-pill rl">Room 140E</span>
+            <span class="room-pill rl">Room 141</span>
+            <span class="room-pill">Rooms 110A–116B</span>
+            <span class="room-pill">Room 142</span>
+          </div>
+        </div>
+
+        <div class="floor-level">
+          <div class="floor-level-header">
+            <span class="floor-badge l2">Level 2</span>
+            <span>Main Stages · Grand Riverview Ballroom · Breakout Rooms (rooms 250–260)</span>
+          </div>
+          <div class="floor-rooms">
+            <span class="room-pill main-hall">Hall A</span>
+            <span class="room-pill keynote-room">Hall B — Keynotes</span>
+            <span class="room-pill main-hall">Hall C</span>
+            <span class="room-pill main-hall">Hall D</span>
+            <span class="room-pill main-hall">Grand Riverview Ballroom</span>
+            <span class="room-pill rl">Room 250A</span>
+            <span class="room-pill rl">Room 251A</span>
+            <span class="room-pill rl">Room 251B</span>
+            <span class="room-pill">Room 260</span>
+          </div>
+        </div>
+
+        <div class="floor-level">
+          <div class="floor-level-header">
+            <span class="floor-badge l3">Level 3</span>
+            <span>Breakout Sessions (rooms 310–360)</span>
+          </div>
+          <div class="floor-rooms">
+            <span class="room-pill">Rooms 310A–314</span>
+            <span class="room-pill rl">Room 320</span>
+            <span class="room-pill">Room 321</span>
+            <span class="room-pill rl">Room 330A</span>
+            <span class="room-pill">Rooms 329–338</span>
+            <span class="room-pill">Rooms 340–341</span>
+            <span class="room-pill rl">Room 355</span>
+            <span class="room-pill">Rooms 350–360</span>
+          </div>
+        </div>
+
+        <div class="floor-level">
+          <div class="floor-level-header">
+            <span class="floor-badge l4">Level 4</span>
+            <span>Breakout Sessions · People Mover Station (rooms 410–431)</span>
+          </div>
+          <div class="floor-rooms">
+            <span class="room-pill rl">Room 410A/B</span>
+            <span class="room-pill rl">Room 412A/B</span>
+            <span class="room-pill rl">Room 413A/B</span>
+            <span class="room-pill">Room 415A/B</span>
+            <span class="room-pill rl">Room 420A/B</span>
+            <span class="room-pill">Rooms 430–431</span>
+          </div>
+        </div>
+        <div class="floor-image-grid">
+          <figure><img src="assets/floor-level1.png" alt="Huntington Place Level 1 floor plan"><figcaption>Level 1 — Exhibit Halls &amp; Training</figcaption></figure>
+          <figure><img src="assets/floor-level2.png" alt="Huntington Place Level 2 floor plan"><figcaption>Level 2 — Main Stages &amp; Ballrooms</figcaption></figure>
+          <figure><img src="assets/floor-level3.png" alt="Huntington Place Level 3 floor plan"><figcaption>Level 3 — Breakout Sessions</figcaption></figure>
+          <figure><img src="assets/floor-level4.png" alt="Huntington Place Level 4 floor plan"><figcaption>Level 4 — Breakout Sessions</figcaption></figure>
+        </div>
+      </div>
+    </dialog>
+
+  <!-- ── Room map tooltip ───────────────────────────────── -->
+  <div id="roomTooltip" class="room-tooltip-pop" hidden role="tooltip" aria-live="polite">
+    <div class="room-tooltip-header">
+      <span class="room-tooltip-name"></span>
+      <span class="room-tooltip-level"></span>
+    </div>
+    <div class="room-tooltip-map">
+      <img class="room-tooltip-img" src="" alt="">
+      <span class="room-tooltip-dot" aria-hidden="true"></span>
+    </div>
+  </div>
+  <!-- ── /Room map tooltip ─────────────────────────────── -->
+
+    <script src="app.js"></script>
+    <script>
+      // Scroll-spy: highlight active nav link
+      (function() {
+        const links = document.querySelectorAll('.topbar nav a');
+        const sections = Array.from(links).map(a => {
+          const id = a.getAttribute('href').replace('#','');
+          return { link: a, section: document.getElementById(id) };
+        }).filter(x => x.section);
+        function update() {
+          const y = window.scrollY + 120;
+          let active = null;
+          for (const { section } of sections) {
+            if (section.offsetTop <= y) active = section.id;
+          }
+          links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + active));
+        }
+        window.addEventListener('scroll', update, { passive: true });
+        update();
+      })();
+    </script>
+
+  </body>
+</html>

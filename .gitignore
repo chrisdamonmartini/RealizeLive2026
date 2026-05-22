@@ -1,0 +1,14 @@
+node_modules/
+outputs/
+preview_supplier_collaboration/
+
+*.pptx
+*.pdf
+
+build_oem_supply_chain_before_after.ps1
+build_supplier_collaboration_draft.ps1
+export_supplier_collaboration_preview.ps1
+
+.DS_Store
+Thumbs.db
+*.log
