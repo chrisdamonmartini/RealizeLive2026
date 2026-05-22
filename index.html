@@ -341,7 +341,7 @@
         </div>
         <div class="contact-grid" aria-label="Siemens contacts">
           <article class="contact-card">
-            <img src="assets/chris-martini.jpg" alt="Chris Martini" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <img src="assets/ChrisMartini.png" alt="Chris Martini" onerror="this.closest('.contact-card').classList.add('missing-photo')">
             <div class="contact-photo-fallback">CM</div>
             <div class="contact-card-body">
               <span>Siemens contact</span><h3>Chris Martini</h3>
@@ -353,7 +353,7 @@
             </div>
           </article>
           <article class="contact-card">
-            <img src="assets/gabi-molina.jpg" alt="Gabrielle Molina, Gabi" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <img src="assets/GabiMolina.png" alt="Gabrielle Molina, Gabi" onerror="this.closest('.contact-card').classList.add('missing-photo')">
             <div class="contact-photo-fallback">GM</div>
             <div class="contact-card-body">
               <span>Siemens contact</span><h3>Gabrielle Molina</h3>
@@ -362,7 +362,7 @@
             </div>
           </article>
           <article class="contact-card">
-            <img src="assets/paul-ebensberger.jpg" alt="Paul Ebensberger" onerror="this.closest('.contact-card').classList.add('missing-photo')">
+            <img src="assets/PaulEbensberger.png" alt="Paul Ebensberger" onerror="this.closest('.contact-card').classList.add('missing-photo')">
             <div class="contact-photo-fallback">PE</div>
             <div class="contact-card-body">
               <span>Siemens contact</span><h3>Paul Ebensberger</h3>
@@ -430,7 +430,32 @@
       <div class="floor-guide">
         <p class="floor-guide-tip"><strong>Room numbers tell you the floor.</strong> 140A → Level 1 &nbsp;·&nbsp; 250A → Level 2 &nbsp;·&nbsp; 320 → Level 3 &nbsp;·&nbsp; 413A → Level 4. Blue rooms are used for Realize LIVE sessions.</p>
 
-        <div class="floor-level">
+        <div class="floor-viewer" id="floorViewer">
+          <div class="floor-viewer-tabs" role="tablist" aria-label="Floor plan levels">
+            <button type="button" class="floor-viewer-tab active" data-floor="1" data-src="assets/floor-level1.png" data-cap="Level 1 — Exhibit Halls &amp; Training Labs (rooms 110–142)" role="tab" aria-selected="true" aria-controls="floorRooms1">
+              <span class="fvt-badge l1">L1</span><span class="fvt-label">Exhibit Halls</span>
+            </button>
+            <button type="button" class="floor-viewer-tab" data-floor="2" data-src="assets/floor-level2.png" data-cap="Level 2 — Main Stages, Grand Riverview Ballroom &amp; Breakouts (rooms 250–260)" role="tab" aria-selected="false" aria-controls="floorRooms2">
+              <span class="fvt-badge l2">L2</span><span class="fvt-label">Main Stages</span>
+            </button>
+            <button type="button" class="floor-viewer-tab" data-floor="3" data-src="assets/floor-level3.png" data-cap="Level 3 — Breakout Sessions (rooms 310–360)" role="tab" aria-selected="false" aria-controls="floorRooms3">
+              <span class="fvt-badge l3">L3</span><span class="fvt-label">Breakouts</span>
+            </button>
+            <button type="button" class="floor-viewer-tab" data-floor="4" data-src="assets/floor-level4.png" data-cap="Level 4 — Breakouts &amp; People Mover Station (rooms 410–431)" role="tab" aria-selected="false" aria-controls="floorRooms4">
+              <span class="fvt-badge l4">L4</span><span class="fvt-label">Breakouts</span>
+            </button>
+          </div>
+          <figure class="floor-viewer-stage" id="floorViewerStage" tabindex="0" aria-label="Zoom floor plan">
+            <img id="floorViewerImg" src="assets/floor-level1.png" alt="Huntington Place Level 1 floor plan">
+            <button type="button" class="floor-viewer-zoom" id="floorViewerZoomBtn" aria-label="Zoom floor plan">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+              <span>Zoom</span>
+            </button>
+            <figcaption id="floorViewerCap">Level 1 — Exhibit Halls &amp; Training Labs (rooms 110–142)</figcaption>
+          </figure>
+        </div>
+
+        <div class="floor-level" id="floorRooms1" data-floor="1" role="tabpanel">
           <div class="floor-level-header">
             <span class="floor-badge l1">Level 1</span>
             <span>Exhibit Halls · Solutions Center · Training Labs (rooms 110–142)</span>
@@ -450,7 +475,7 @@
           </div>
         </div>
 
-        <div class="floor-level">
+        <div class="floor-level" id="floorRooms2" data-floor="2" role="tabpanel" hidden>
           <div class="floor-level-header">
             <span class="floor-badge l2">Level 2</span>
             <span>Main Stages · Grand Riverview Ballroom · Breakout Rooms (rooms 250–260)</span>
@@ -468,7 +493,7 @@
           </div>
         </div>
 
-        <div class="floor-level">
+        <div class="floor-level" id="floorRooms3" data-floor="3" role="tabpanel" hidden>
           <div class="floor-level-header">
             <span class="floor-badge l3">Level 3</span>
             <span>Breakout Sessions (rooms 310–360)</span>
@@ -485,7 +510,7 @@
           </div>
         </div>
 
-        <div class="floor-level">
+        <div class="floor-level" id="floorRooms4" data-floor="4" role="tabpanel" hidden>
           <div class="floor-level-header">
             <span class="floor-badge l4">Level 4</span>
             <span>Breakout Sessions · People Mover Station (rooms 410–431)</span>
@@ -499,14 +524,17 @@
             <span class="room-pill">Rooms 430–431</span>
           </div>
         </div>
-        <div class="floor-image-grid">
-          <figure><img src="assets/floor-level1.png" alt="Huntington Place Level 1 floor plan"><figcaption>Level 1 — Exhibit Halls &amp; Training</figcaption></figure>
-          <figure><img src="assets/floor-level2.png" alt="Huntington Place Level 2 floor plan"><figcaption>Level 2 — Main Stages &amp; Ballrooms</figcaption></figure>
-          <figure><img src="assets/floor-level3.png" alt="Huntington Place Level 3 floor plan"><figcaption>Level 3 — Breakout Sessions</figcaption></figure>
-          <figure><img src="assets/floor-level4.png" alt="Huntington Place Level 4 floor plan"><figcaption>Level 4 — Breakout Sessions</figcaption></figure>
-        </div>
       </div>
     </dialog>
+
+  <!-- ── Floor-plan lightbox ───────────────────────────── -->
+  <div id="floorLightbox" class="floor-lightbox" role="dialog" aria-modal="true" aria-label="Floor plan viewer" hidden>
+    <div class="floor-lightbox-inner">
+      <button type="button" class="floor-lightbox-close" id="floorLightboxClose" aria-label="Close">✕</button>
+      <div class="floor-lightbox-img-wrap"><img id="floorLightboxImg" src="" alt=""></div>
+      <div class="floor-lightbox-caption" id="floorLightboxCap"></div>
+    </div>
+  </div>
 
   <!-- ── Room map tooltip ───────────────────────────────── -->
   <div id="roomTooltip" class="room-tooltip-pop" hidden role="tooltip" aria-live="polite">
@@ -525,21 +553,96 @@
     <script>
       // Scroll-spy: highlight active nav link
       (function() {
-        const links = document.querySelectorAll('.topbar nav a');
-        const sections = Array.from(links).map(a => {
+        const links = Array.from(document.querySelectorAll('.topbar nav a'));
+        const entries = links.map(a => {
           const id = a.getAttribute('href').replace('#','');
           return { link: a, section: document.getElementById(id) };
         }).filter(x => x.section);
         function update() {
           const y = window.scrollY + 120;
+          // Sort by current offsetTop so DOM order (not nav order) decides which section wins.
+          const sorted = entries.slice().sort((a, b) => a.section.offsetTop - b.section.offsetTop);
           let active = null;
-          for (const { section } of sections) {
+          for (const { section } of sorted) {
             if (section.offsetTop <= y) active = section.id;
           }
           links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + active));
         }
         window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update, { passive: true });
         update();
+      })();
+
+      // Floor-plan viewer: tabs + zoom lightbox
+      (function() {
+        const viewer = document.getElementById('floorViewer');
+        if (!viewer) return;
+        const tabs = viewer.querySelectorAll('.floor-viewer-tab');
+        const stage = document.getElementById('floorViewerStage');
+        const img = document.getElementById('floorViewerImg');
+        const cap = document.getElementById('floorViewerCap');
+        const zoomBtn = document.getElementById('floorViewerZoomBtn');
+        const lightbox = document.getElementById('floorLightbox');
+        const lbImg = document.getElementById('floorLightboxImg');
+        const lbCap = document.getElementById('floorLightboxCap');
+        const lbClose = document.getElementById('floorLightboxClose');
+
+        const roomsPanels = document.querySelectorAll('.floor-level[data-floor]');
+        function selectFloor(tab) {
+          if (!tab || tab.classList.contains('active')) return;
+          tabs.forEach(t => {
+            t.classList.toggle('active', t === tab);
+            t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+          });
+          const src = tab.getAttribute('data-src');
+          const capText = tab.getAttribute('data-cap');
+          const level = tab.getAttribute('data-floor');
+          roomsPanels.forEach(p => {
+            const match = p.getAttribute('data-floor') === level;
+            p.hidden = !match;
+          });
+          stage.classList.add('is-swapping');
+          // Preload then swap to avoid flash of broken image
+          const pre = new Image();
+          pre.onload = () => {
+            img.src = src;
+            img.alt = 'Huntington Place Level ' + level + ' floor plan';
+            cap.innerHTML = capText;
+            requestAnimationFrame(() => stage.classList.remove('is-swapping'));
+          };
+          pre.onerror = () => stage.classList.remove('is-swapping');
+          pre.src = src;
+        }
+
+        tabs.forEach(t => t.addEventListener('click', () => selectFloor(t)));
+
+        function openLightbox() {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbCap.textContent = cap.textContent;
+          lightbox.hidden = false;
+          lightbox.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          lbClose.focus();
+        }
+        function closeLightbox() {
+          lightbox.classList.remove('open');
+          lightbox.hidden = true;
+          document.body.style.overflow = '';
+        }
+        stage.addEventListener('click', (e) => {
+          // Don't trigger zoom when clicking the explicit Zoom button (it bubbles, but fine)
+          openLightbox();
+        });
+        stage.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(); }
+        });
+        zoomBtn.addEventListener('click', (e) => { e.stopPropagation(); openLightbox(); });
+        lbClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+        });
       })();
     </script>
 
